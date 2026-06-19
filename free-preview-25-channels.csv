@@ -1,0 +1,26 @@
+category,name,url,best_for,cost_hint,submit_path_or_note,priority
+Startup launch,Product Hunt,https://www.producthunt.com,Apps/SaaS/AI tools/free tools,Free,Launch via product page,High
+Startup launch,Indie Hackers,https://www.indiehackers.com,Founder stories/build in public,Free,Post value-first story or product update,High
+Startup launch,Hacker News Show HN,https://news.ycombinator.com,Developer tools/technical products,Free,Use Show HN format,High
+Startup launch,BetaList,https://betalist.com,Pre-launch startups,Free/Paid options,Submit startup,High
+Startup launch,MicroLaunch,https://microlaunch.net,Micro products/startups,Free/Paid unknown,Launch product,High
+Startup launch,Uneed,https://www.uneed.best,Tools and products,Free/Paid unknown,Submit tool,High
+Startup launch,Peerlist Launchpad,https://peerlist.io/launchpad,Developer/design products,Free,Launchpad submission,High
+Startup launch,Dev Hunt,https://devhunt.org,Developer tools,Free/Paid unknown,Submit tool,High
+AI directory,There's An AI For That,https://theresanaiforthat.com,AI tools,Paid/unknown,Submit AI,High
+AI directory,Futurepedia,https://www.futurepedia.io,AI tools,Paid/unknown,Submit tool,High
+AI directory,Future Tools,https://www.futuretools.io,AI tools,Paid/unknown,Submit tool,High
+AI directory,TopAI.tools,https://topai.tools,AI tools,Unknown,Submit AI tool,Medium
+AI directory,Easy With AI,https://easywithai.com,AI tools,Unknown,Submit tool,Medium
+Developer community,Reddit r/SideProject,https://www.reddit.com/r/SideProject,Side projects,Free,Value-first post,High
+Developer community,Reddit r/indiehackers,https://www.reddit.com/r/indiehackers,Indie products,Free,Value-first post,High
+Developer community,Reddit r/SaaS,https://www.reddit.com/r/SaaS,SaaS founders,Free,Value-first post,High
+Developer community,DEV Community,https://dev.to,Developer tools/tutorials,Free,Write tutorial/case study,Medium
+Developer community,Hashnode,https://hashnode.com,Developer articles,Free,Publish article,Medium
+Directories,AlternativeTo,https://alternativeto.net,Software alternatives,Free,Add product,High
+Directories,SaaSHub,https://www.saashub.com,SaaS alternatives,Free/Paid,Add product,High
+Directories,StackShare,https://stackshare.io,Developer tools,Free,Add tool/profile,Medium
+Creator marketplaces,Gumroad Discover,https://gumroad.com,Digital products,Fee on sales,Product listing/Discover,High
+Creator marketplaces,Lemon Squeezy,https://www.lemonsqueezy.com,Digital products/software,Fee on sales,Product store,High
+SEO content,Own blog: where to submit AI tool,https://example.com/where-to-submit-ai-tool,AI tool makers,Free,Publish on own site,High
+SEO content,Own blog: launch checklist,https://example.com/launch-checklist,Lead magnet page,Free,Publish on own site,High
