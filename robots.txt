@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tristan-86.github.io/launchlist-kit-preview/sitemap.xml
